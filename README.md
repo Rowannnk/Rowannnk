@@ -2,7 +2,6 @@
 # Hi, I'm Min Khant Kyaw 👋
 👨‍💻 Software Engineer | Full-Stack Development
 
-Passionate about building software, exploring system architecture, and solving engineering challenges.
 
 🔭 Exploring backend engineering, system design, and scalable applications
 
@@ -67,7 +66,7 @@ Passionate about building software, exploring system architecture, and solving e
 
 
 
-## My GitHub Contributions
-![GitHub Contributions](https://raw.githubusercontent.com/Rowannnk/Rowannnk/output/contributions.svg)
+## My Contributions
 
+![GitHub Contributions](https://contribkit.app/user/Rowannnk.svg)
 
