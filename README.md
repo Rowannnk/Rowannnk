@@ -64,9 +64,14 @@ Passionate about building software, exploring system architecture, and solving e
 
 
 ## 📊 GitHub Stats
+![GitHub Stats](https://github-stats-extended.vercel.app/api?username=Rowannnk&show_icons=true&theme=tokyonight)
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Rowannnk&show_icons=true&theme=tokyonight)
 
-## 🔥 GitHub Streak
+## 🔥 GitHub Contributions
+![GitHub Contributions](https://streak-stats.demolab.com?user=Rowannnk&theme=tokyonight&hide_current_streak=true&hide_longest_streak=true)
 
-![GitHub Streak](https://streak-stats.demolab.com?user=Rowannnk&theme=tokyonight)
+
+## 🚀 Most Used Languages
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Rowannnk&layout=compact&theme=tokyonight&langs_count=8)
+
