@@ -66,7 +66,8 @@ Passionate about building software, exploring system architecture, and solving e
 
 
 
-## 🔥 GitHub Contributions
-![GitHub Contributions](https://streak-stats.demolab.com?user=Rowannnk&theme=tokyonight&hide_current_streak=true&hide_longest_streak=true)
+
+## My GitHub Contributions
+![GitHub Contributions](https://raw.githubusercontent.com/Rowannnk/Rowannnk/output/contributions.svg)
 
 
