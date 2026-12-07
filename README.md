@@ -29,6 +29,8 @@ Passionate about building software, exploring system architecture, and solving e
 ![Swift](https://img.shields.io/badge/Swift-F05138?style=for-the-badge&logo=swift&logoColor=white)
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
 ![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+
 
 ### Frontend & Mobile
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
@@ -63,15 +65,8 @@ Passionate about building software, exploring system architecture, and solving e
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
 
 
-## 📊 GitHub Stats
-![GitHub Stats](https://github-stats-extended.vercel.app/api?username=Rowannnk&show_icons=true&theme=tokyonight)
-
 
 ## 🔥 GitHub Contributions
 ![GitHub Contributions](https://streak-stats.demolab.com?user=Rowannnk&theme=tokyonight&hide_current_streak=true&hide_longest_streak=true)
 
-
-## 🚀 Most Used Languages
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Rowannnk&layout=compact&theme=tokyonight&langs_count=8)
 
